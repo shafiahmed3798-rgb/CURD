@@ -47,8 +47,8 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 ```
 ## OUTPUT
+![alt text](image.png)
 
-![alt text](../../image.png)
 
 ## RESULT
 
