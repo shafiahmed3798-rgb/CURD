@@ -18,12 +18,37 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
 ## PROGRAM
+```
+<html>
+<head>
+    <title>Customer Churn Rate Calculator</title>
+</head>
 
+<body>
 
+    <h2>Customer Churn Rate Calculator</h2>
 
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Total Customers at Start:</label><br>
+        <input type="number" name="cstart" required><br><br>
+
+        <label>Customers Lost:</label><br>
+        <input type="number" name="clost" required><br><br>
+
+        <button type="submit">Calculate</button>
+    </form>
+    <h3>Customers at Start: {{ cstart }}%</h3>
+    <h3>Customers Lost: {{ clost }}%</h3>
+    <h3>Customer Churn Rate: {{ churn }}%</h3>
+    
+</body>
+
+```
 ## OUTPUT
 
-
+![alt text](../../image.png)
 
 ## RESULT
 
